@@ -14,7 +14,6 @@
 
 #include <string>
 #include <iostream>
-#include <fstream>
 
 class	Harl
 {
@@ -26,9 +25,5 @@ class	Harl
 	public:
 		void complain( std::string level );
 };
-
-
-
-
 
 #endif
