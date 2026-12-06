@@ -18,6 +18,15 @@ int	main(void)
 {
 	std::string	string;
 	std::string* stringPTR;
-	std::string& stringREF;
-	
+	std::string& stringREF = string;
+
+	string = "HI THIS IS BRAIN";
+	stringPTR = &string;
+	std::cout << "memory address string : " << &string << std::endl;
+	std::cout << "memory address stringPTR : " << stringPTR << std::endl;
+	std::cout << "memory address stringREF : " << &stringREF << std::endl;
+
+	std::cout << "value string : " << string << std::endl;
+	std::cout << "value stringPTR : " << *stringPTR << std::endl;
+	std::cout << "value stringREF : " << stringREF << std::endl;
 }
