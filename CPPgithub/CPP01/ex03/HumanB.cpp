@@ -1,7 +1,7 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   zombie.hpp                                      :+:      :+:    :+:      */
+/*   HumanB.cpp                                      :+:      :+:    :+:      */
 /*                                                    +:+ +:+         +:+     */
 /*   By: onotteau <onotteau@42lausanne.ch>            +#+  +:+       +#+      */
 /*                                                +#+#+#+#+#+   +#+           */
@@ -9,14 +9,22 @@
 /*   Updated: 2025/10/25 18:45:48 by onotteau         ###   ####lausanne.ch   */
 /*                                                                            */
 /* ************************************************************************** */
-#include "Zombie.hpp"
+#include "HumanB.hpp"
+ 
+ HumanB::HumanB(std::string nameH)
+        :name(nameH), ptr_weapon(NULL)
+ {
+ }
 
-Zombie::Zombie(std::string name)
+void    HumanB::setWeapon(Weapon &weapon)
 {
-	Zname = name;
+    ptr_weapon = &weapon;
 }
-
-void Zombie::announce()
+ 
+void    HumanB::attack(void)
 {
-	std :: cout<<Zname<<": BraiiiiiiinnnzzzZ..."<<std::endl;
+    if (ptr_weapon != NULL)
+        std::cout << name <<" attacks with their "<< ptr_weapon->getType() <<std::endl;
+	else
+		std::cout << name <<" Jim has no weapon" <<std::endl;
 }
