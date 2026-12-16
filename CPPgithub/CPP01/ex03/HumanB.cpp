@@ -26,5 +26,5 @@ void    HumanB::attack(void)
     if (ptr_weapon != NULL)
         std::cout << name <<" attacks with their "<< ptr_weapon->getType() <<std::endl;
 	else
-		std::cout << name <<" Jim has no weapon" <<std::endl;
+		std::cout << name <<" has no weapon" <<std::endl;
 }
