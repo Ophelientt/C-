@@ -14,9 +14,10 @@
 int main()
 {
 	int	index = 0;
+	int nb_zb = 6;
 
-	Zombie	*lst_Z = zombieHorde(5, "Bob");
-	while (index < 5)
+	Zombie	*lst_Z = zombieHorde(nb_zb, "Bob");
+	while (index < nb_zb)
 	{
 		lst_Z[index].announce();
 		index++;

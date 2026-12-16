@@ -11,7 +11,7 @@
 /* ************************************************************************** */
 #include "Zombie.hpp"
 
-Zombie* zombieHorde( int N, std::string name)
+Zombie* zombieHorde(int N, std::string name)
 {
     Zombie* Z_lst;
     int index;
